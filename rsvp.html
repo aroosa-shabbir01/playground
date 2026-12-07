@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding RSVP</title>
+</head>
+<body>
+    <header>
+         <h1>Wedding RSVP</h1>
+         <P>We would love to celebrate with you!</P>
+    </header>
+    <main>
+         <section>
+             <h2>Join Our Celebration</h2>
+             <p>Please fill in the details below to confirm your attendance.</p>
+             <form>
+             <label for="guest-name">Full Name</label>
+             <input type="text" id="guest-name" name="guest-name"
+             placeholder="Enter your full name" required>
+             <br><br>
+             <p>Will you attend?</p>
+             <input type="radio" id="yes" name="attendance" value="yes"
+             required>
+             <label for="yes">Yes, I'll be there!</label>
+             <input type="radio" id="no" name="attendance" value="no"
+             required>
+             <label for="no">Sorry, I can't attend.</label>
+             <br><br>
+             <label for="guests">Number of Guests:</label>
+             <input type="numbers" id="guests" name="number_of_guests"
+             min="1" max="5" required>
+             <br><br>
+             <label for="message">Special Message:</label>
+             <textarea id="message" name="special_message" placeholder="Write your message here..."
+             row="4" cols="30"></textarea>
+             <br><br>
+             <button type="submit">Submit RSVP</button>
+             </form>
+         </section>
+    </main>
+     <footer>
+         <p>Thank you for being part of our celebration!</p>
+         <p>&copy; 2026 Wedding RSVP. All rights reserved.</p>
+     </footer>
+    
+</body>
+</html>
