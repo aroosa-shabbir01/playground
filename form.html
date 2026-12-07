@@ -7,17 +7,23 @@
 </head>
 <body>
      <h1>Contact Us</h1>
-     <form>
+     <form action="/sybmit" method="post">
          <label for="name">Your Name</lable>
          <input type="text" id="name"
-         name="user_name">
+         name="user_name" 
+         placeholder="Enter your name" required>
          <br><br>
          <label for="email">Your Email</lable>
          <input type="email" id="email"
-         name="user_email">
+         name="user_email" 
+         placeholder="Enter your email" required>
+         <br><br>
+         <label for="phone">Phone Number</label>
+         <input type="tel" id="phone" name="phone"
+         placeholder="Enter your phone number" required>
          <br><br>
          <label for="message">Your Message</lable>
-         <textarea id="message" name="user_message"></textarea>
+         <textarea id="message" name="user_message" placeholder="Enter your message"></textarea>
          <br><br>
          <button type="submit">Send</button>
      </form>
